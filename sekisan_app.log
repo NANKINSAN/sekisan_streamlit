@@ -1,0 +1,552 @@
+2026-11-28 18:52:24 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-6\test_app_boot_add_hierarchy_an0\ui_test.db
+2026-11-28 18:52:25 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-6\test_app_boot_add_hierarchy_an0\ui_test.db
+2026-11-28 18:52:25 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 18:52:25 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 18:52:25 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=1 title='次期基幹システム開発'
+2026-11-28 18:52:25 [INFO] sekisan.views.state: Saving current estimate: estimate_id=None project_id=1 title='次期基幹システム開発' force=False
+2026-11-28 18:52:25 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='次期基幹システム開発' total_man_days=5.50 force=False
+2026-11-28 18:52:25 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:52:25 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 18:52:25.592384
+2026-11-28 18:52:25 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-6\test_dirty_project_switch_canc0\switch_test.db
+2026-11-28 18:52:25 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-6\test_dirty_project_switch_canc0\switch_test.db
+2026-11-28 18:52:25 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 18:52:25 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 18:52:25 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=1 title='案件A'
+2026-11-28 18:52:26 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=True)
+2026-11-28 18:52:26 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 18:52:26 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=True)
+2026-11-28 18:52:26 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 18:52:26 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-6\test_master_dialog_does_not_re0\dialog_test.db
+2026-11-28 18:52:26 [INFO] sekisan.views.master_dialog: Opened dialog: マスタ・アプリ設定
+2026-11-28 18:52:26 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-6\test_db_initialization_wal_and0\test_sekisan.db
+2026-11-28 18:52:26 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-6\test_master_crud_and_foreign_k0\crud.db
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='セキュリティ見積' total_man_days=3.00 force=False
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 18:52:26.697990
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 18:52:26 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-6\test_tree_rollup_clone_and_mut0\tree.db
+2026-11-28 18:52:26 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-6\test_optimistic_locking_and_fo0\lock.db
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=None title='初期見積' total_man_days=20.00 force=False
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 18:52:26.768633
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='UserB更新版' total_man_days=20.00 force=False
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 18:52:26.776987
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='UserA競合版' total_man_days=20.00 force=False
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:52:26 [WARNING] sekisan.controllers.estimate_controller: OptimisticLockError: estimate_id=1 expected=2026-11-28 18:52:26.768633 current=2026-11-28 18:52:26.776987
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='UserA強制上書き版' total_man_days=20.00 force=True
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 18:52:26.788002
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='削除済みへの保存' total_man_days=20.00 force=True
+2026-11-28 18:52:26 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:52:26 [WARNING] sekisan.controllers.estimate_controller: OptimisticLockError: estimate_id=1 was deleted
+2026-11-28 18:52:26 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-6\test_excel_export_structure_an0\excel.db
+2026-11-28 18:52:26 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-6\test_csv_export_utf8_sig_forma0\csv.db
+2026-11-28 18:53:12 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-7\test_app_boot_add_hierarchy_an0\ui_test.db
+2026-11-28 18:53:12 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-7\test_app_boot_add_hierarchy_an0\ui_test.db
+2026-11-28 18:53:12 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 18:53:12 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 18:53:12 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=1 title='次期基幹システム開発'
+2026-11-28 18:53:13 [INFO] sekisan.views.state: Saving current estimate: estimate_id=None project_id=1 title='次期基幹システム開発' force=False
+2026-11-28 18:53:13 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='次期基幹システム開発' total_man_days=5.50 force=False
+2026-11-28 18:53:13 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:53:13 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 18:53:13.539327
+2026-11-28 18:53:13 [INFO] sekisan.views.state: Save complete: estimate_id=1 updated_at=2026-11-28 18:53:13.539327
+2026-11-28 18:53:13 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 18:53:13 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-7\test_dirty_project_switch_canc0\switch_test.db
+2026-11-28 18:53:13 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-7\test_dirty_project_switch_canc0\switch_test.db
+2026-11-28 18:53:13 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 18:53:13 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 18:53:13 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=1 title='案件A'
+2026-11-28 18:53:14 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=True)
+2026-11-28 18:53:14 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 18:53:14 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 18:53:14 [INFO] sekisan.views.header_bar: Unsaved dialog choice: キャンセル
+2026-11-28 18:53:14 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=True)
+2026-11-28 18:53:14 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 18:53:14 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 18:53:14 [INFO] sekisan.views.header_bar: Unsaved dialog choice: 保存して切替
+2026-11-28 18:53:14 [INFO] sekisan.views.state: Saving current estimate: estimate_id=None project_id=1 title='案件A' force=False
+2026-11-28 18:53:14 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='案件A' total_man_days=8.00 force=False
+2026-11-28 18:53:14 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:53:14 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 18:53:14.393103
+2026-11-28 18:53:14 [INFO] sekisan.views.state: Save complete: estimate_id=1 updated_at=2026-11-28 18:53:14.393103
+2026-11-28 18:53:14 [INFO] sekisan.views.state: Switching project: target project_id=2
+2026-11-28 18:53:14 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=2 title='案件B'
+2026-11-28 18:53:14 [INFO] sekisan.views.state: Saving current estimate: estimate_id=None project_id=2 title='案件B' force=False
+2026-11-28 18:53:14 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=2 title='案件B' total_man_days=3.25 force=False
+2026-11-28 18:53:14 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:53:14 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 18:53:14.822986
+2026-11-28 18:53:14 [INFO] sekisan.views.state: Save complete: estimate_id=2 updated_at=2026-11-28 18:53:14.822986
+2026-11-28 18:53:14 [INFO] sekisan.views.header_bar: Project selectbox changed: 2 -> 1 (is_dirty=False)
+2026-11-28 18:53:14 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 18:53:14 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 18:53:14 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=1 project_id=1 updated_at=2026-11-28 18:53:14.393103
+2026-11-28 18:53:15 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-7\test_master_dialog_does_not_re0\dialog_test.db
+2026-11-28 18:53:15 [INFO] sekisan.views.master_dialog: Opened dialog: マスタ・アプリ設定
+2026-11-28 18:53:15 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-7\test_db_initialization_wal_and0\test_sekisan.db
+2026-11-28 18:53:15 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-7\test_master_crud_and_foreign_k0\crud.db
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='セキュリティ見積' total_man_days=3.00 force=False
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 18:53:15.286391
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 18:53:15 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-7\test_tree_rollup_clone_and_mut0\tree.db
+2026-11-28 18:53:15 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-7\test_optimistic_locking_and_fo0\lock.db
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=None title='初期見積' total_man_days=20.00 force=False
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 18:53:15.358671
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='UserB更新版' total_man_days=20.00 force=False
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 18:53:15.364893
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='UserA競合版' total_man_days=20.00 force=False
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:53:15 [WARNING] sekisan.controllers.estimate_controller: OptimisticLockError: estimate_id=1 expected=2026-11-28 18:53:15.358671 current=2026-11-28 18:53:15.364893
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='UserA強制上書き版' total_man_days=20.00 force=True
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 18:53:15.375351
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='削除済みへの保存' total_man_days=20.00 force=True
+2026-11-28 18:53:15 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:53:15 [WARNING] sekisan.controllers.estimate_controller: OptimisticLockError: estimate_id=1 was deleted
+2026-11-28 18:53:15 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-7\test_excel_export_structure_an0\excel.db
+2026-11-28 18:53:15 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-7\test_csv_export_utf8_sig_forma0\csv.db
+2026-11-28 18:54:59 [INFO] sekisan.models.database: Initializing database at D:\python\sekisan_streamlit\sekisan.db
+2026-11-28 18:55:11 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 18:55:11 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 18:55:11 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 18:55:11 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=2 project_id=1 updated_at=2026-11-28 17:18:08.839485
+2026-11-28 18:55:15 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=False)
+2026-11-28 18:55:15 [INFO] sekisan.views.state: Switching project: target project_id=2
+2026-11-28 18:55:15 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=2 title='tes2'
+2026-11-28 18:55:19 [INFO] sekisan.views.header_bar: Project selectbox changed: 2 -> 1 (is_dirty=False)
+2026-11-28 18:55:19 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 18:55:19 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 18:55:19 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=2 project_id=1 updated_at=2026-11-28 17:18:08.839485
+2026-11-28 18:55:30 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=True)
+2026-11-28 18:55:30 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 18:55:34 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 18:55:34 [INFO] sekisan.views.header_bar: Unsaved dialog choice: 破棄して切替
+2026-11-28 18:55:34 [INFO] sekisan.views.state: Switching project: target project_id=2
+2026-11-28 18:55:34 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=2 title='tes2'
+2026-11-28 18:55:36 [INFO] sekisan.views.header_bar: Project selectbox changed: 2 -> 1 (is_dirty=False)
+2026-11-28 18:55:36 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 18:55:36 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 18:55:37 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=2 project_id=1 updated_at=2026-11-28 17:18:08.839485
+2026-11-28 18:56:13 [INFO] sekisan.views.state: Saving current estimate: estimate_id=2 project_id=1 title='テスト件名' force=False
+2026-11-28 18:56:13 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=2 project_id=1 title='テスト件名' total_man_days=0.00 force=False
+2026-11-28 18:56:13 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:56:13 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 18:56:13.055967
+2026-11-28 18:56:13 [INFO] sekisan.views.state: Save complete: estimate_id=2 updated_at=2026-11-28 18:56:13.055967
+2026-11-28 18:56:18 [INFO] sekisan.views.master_dialog: Opened dialog: マスタ・アプリ設定
+2026-11-28 18:56:26 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 18:56:40 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'open_new_project'})
+2026-11-28 18:56:43 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'open_new_project'})
+2026-11-28 18:56:43 [INFO] sekisan.views.header_bar: Unsaved dialog choice: 保存して切替
+2026-11-28 18:56:43 [INFO] sekisan.views.state: Saving current estimate: estimate_id=2 project_id=1 title='テスト件名' force=False
+2026-11-28 18:56:43 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=2 project_id=1 title='テスト件名' total_man_days=1.20 force=False
+2026-11-28 18:56:43 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:56:43 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 18:56:43.092506
+2026-11-28 18:56:43 [INFO] sekisan.views.state: Save complete: estimate_id=2 updated_at=2026-11-28 18:56:43.092506
+2026-11-28 18:56:43 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 18:56:51 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 18:56:51 [INFO] sekisan.views.master_dialog: Created new project via dialog: id=3 name='test3'
+2026-11-28 18:56:51 [INFO] sekisan.views.state: Switching project: target project_id=3
+2026-11-28 18:56:51 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=3 title='test3'
+2026-11-28 18:56:56 [INFO] sekisan.views.header_bar: Project selectbox changed: 3 -> 1 (is_dirty=False)
+2026-11-28 18:56:56 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 18:56:56 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 18:56:56 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=2 project_id=1 updated_at=2026-11-28 18:56:43.092506
+2026-11-28 18:57:11 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=False)
+2026-11-28 18:57:11 [INFO] sekisan.views.state: Switching project: target project_id=2
+2026-11-28 18:57:11 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=2 title='tes2'
+2026-11-28 18:57:15 [INFO] sekisan.views.state: Saving current estimate: estimate_id=None project_id=2 title='tes2' force=False
+2026-11-28 18:57:15 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=2 title='tes2' total_man_days=0.00 force=False
+2026-11-28 18:57:15 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 18:57:15 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=3 updated_at=2026-11-28 18:57:15.820032
+2026-11-28 18:57:15 [INFO] sekisan.views.state: Save complete: estimate_id=3 updated_at=2026-11-28 18:57:15.820032
+2026-11-28 18:57:17 [INFO] sekisan.views.header_bar: Deleted estimate_id=3
+2026-11-28 18:57:17 [INFO] sekisan.views.state: Switching project: target project_id=2
+2026-11-28 18:57:17 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=2 title='tes2'
+2026-11-28 18:57:22 [INFO] sekisan.views.header_bar: Project selectbox changed: 2 -> 1 (is_dirty=False)
+2026-11-28 18:57:22 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 18:57:22 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 18:57:22 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=2 project_id=1 updated_at=2026-11-28 18:56:43.092506
+2026-11-28 18:57:25 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=False)
+2026-11-28 18:57:25 [INFO] sekisan.views.state: Switching project: target project_id=2
+2026-11-28 18:57:25 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=2 title='tes2'
+2026-11-28 18:57:34 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 18:57:39 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 18:57:39 [INFO] sekisan.views.master_dialog: Cancelled dialog: 新規件名の追加
+2026-11-28 19:04:07 [INFO] sekisan.views.header_bar: Project selectbox changed: 2 -> 1 (is_dirty=True)
+2026-11-28 19:04:07 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 1})
+2026-11-28 19:04:09 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 1})
+2026-11-28 19:04:09 [INFO] sekisan.views.header_bar: Unsaved dialog choice: 破棄して切替
+2026-11-28 19:04:09 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:04:09 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 19:04:09 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=2 project_id=1 updated_at=2026-11-28 18:56:43.092506
+2026-11-28 19:07:59 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_app_boot_add_hierarchy_an0\ui_test.db
+2026-11-28 19:07:59 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_app_boot_add_hierarchy_an0\ui_test.db
+2026-11-28 19:07:59 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:07:59 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:07:59 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=1 title='次期基幹システム開発'
+2026-11-28 19:08:00 [INFO] sekisan.views.state: Saving current estimate: estimate_id=None project_id=1 title='次期基幹システム開発' force=False
+2026-11-28 19:08:00 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='次期基幹システム開発' total_man_days=5.50 force=False
+2026-11-28 19:08:00 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:08:00 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:08:00.324582
+2026-11-28 19:08:00 [INFO] sekisan.views.state: Save complete: estimate_id=1 updated_at=2026-11-28 19:08:00.324582
+2026-11-28 19:08:00 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:08:00 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_dirty_project_switch_canc0\switch_test.db
+2026-11-28 19:08:00 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_dirty_project_switch_canc0\switch_test.db
+2026-11-28 19:08:00 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:08:00 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:08:00 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=1 title='案件A'
+2026-11-28 19:08:00 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=True)
+2026-11-28 19:08:00 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 19:08:00 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 19:08:00 [INFO] sekisan.views.header_bar: Unsaved dialog choice: キャンセル
+2026-11-28 19:08:01 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=True)
+2026-11-28 19:08:01 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 19:08:01 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 19:08:01 [INFO] sekisan.views.header_bar: Unsaved dialog choice: 保存して切替
+2026-11-28 19:08:01 [INFO] sekisan.views.state: Saving current estimate: estimate_id=None project_id=1 title='案件A' force=False
+2026-11-28 19:08:01 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='案件A' total_man_days=8.00 force=False
+2026-11-28 19:08:01 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:08:01 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:08:01.105623
+2026-11-28 19:08:01 [INFO] sekisan.views.state: Save complete: estimate_id=1 updated_at=2026-11-28 19:08:01.105623
+2026-11-28 19:08:01 [INFO] sekisan.views.state: Switching project: target project_id=2
+2026-11-28 19:08:01 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=2 title='案件B'
+2026-11-28 19:08:01 [INFO] sekisan.views.state: Saving current estimate: estimate_id=None project_id=2 title='案件B' force=False
+2026-11-28 19:08:01 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=2 title='案件B' total_man_days=3.25 force=False
+2026-11-28 19:08:01 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:08:01 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 19:08:01.541623
+2026-11-28 19:08:01 [INFO] sekisan.views.state: Save complete: estimate_id=2 updated_at=2026-11-28 19:08:01.541623
+2026-11-28 19:08:01 [INFO] sekisan.views.header_bar: Project selectbox changed: 2 -> 1 (is_dirty=False)
+2026-11-28 19:08:01 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:08:01 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:08:01 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=1 project_id=1 updated_at=2026-11-28 19:08:01.105623
+2026-11-28 19:08:01 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_master_dialog_does_not_re0\dialog_test.db
+2026-11-28 19:08:01 [INFO] sekisan.views.master_dialog: Opened dialog: マスタ・アプリ設定
+2026-11-28 19:08:01 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_delete_confirmation_dialo0\del_dialog_test.db
+2026-11-28 19:08:02 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_delete_confirmation_dialo0\del_dialog_test.db
+2026-11-28 19:08:02 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:08:02 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:08:02 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=1 title='削除確認案件'
+2026-11-28 19:08:02 [INFO] sekisan.views.tree_editor: Opened dialog: 項目の削除確認 (level=大分類 name='新しい大分類' descendants=1)
+2026-11-28 19:08:02 [INFO] sekisan.views.header_bar: Opened dialog: 案件の削除確認 (project_id=1 name='削除確認案件')
+2026-11-28 19:08:02 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_db_initialization_wal_and0\test_sekisan.db
+2026-11-28 19:08:02 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_master_crud_and_foreign_k0\crud.db
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='セキュリティ見積' total_man_days=3.00 force=False
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:08:02.449734
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:08:02 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_tree_rollup_clone_and_mut0\tree.db
+2026-11-28 19:08:02 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_optimistic_locking_and_fo0\lock.db
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=None title='初期見積' total_man_days=20.00 force=False
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:08:02.521279
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='UserB更新版' total_man_days=20.00 force=False
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:08:02.529262
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='UserA競合版' total_man_days=20.00 force=False
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:08:02 [WARNING] sekisan.controllers.estimate_controller: OptimisticLockError: estimate_id=1 expected=2026-11-28 19:08:02.521279 current=2026-11-28 19:08:02.529262
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='UserA強制上書き版' total_man_days=20.00 force=True
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:08:02.538654
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='削除済みへの保存' total_man_days=20.00 force=True
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:08:02 [WARNING] sekisan.controllers.estimate_controller: OptimisticLockError: estimate_id=1 was deleted
+2026-11-28 19:08:02 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_excel_export_structure_an0\excel.db
+2026-11-28 19:08:02 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_csv_export_utf8_sig_forma0\csv.db
+2026-11-28 19:08:02 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-8\test_delete_project_and_estima0\delete_proj.db
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='削除対象案件' total_man_days=20.00 force=False
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:08:02.677119
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=2 title='残す案件' total_man_days=20.00 force=False
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 19:08:02.695279
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Starting delete_project_and_estimates: project_id=1
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Committed delete_project_and_estimates: project_id=1
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:08:02 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 19:08:45 [INFO] sekisan.models.database: Initializing database at D:\python\sekisan_streamlit\sekisan.db
+2026-11-28 19:09:17 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:09:17 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:09:17 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 19:09:17 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=2 project_id=1 updated_at=2026-11-28 18:56:43.092506
+2026-11-28 19:09:57 [INFO] sekisan.views.tree_editor: Opened dialog: 項目の削除確認 (level=詳細項目 name='新しい詳細項目' descendants=0)
+2026-11-28 19:10:01 [INFO] sekisan.views.tree_editor: Opened dialog: 項目の削除確認 (level=詳細項目 name='新しい詳細項目' descendants=0)
+2026-11-28 19:10:01 [INFO] sekisan.views.tree_editor: Deleted tree node: uid=7191cfdd2bc4484ca421b85a1ea38c80 name='新しい詳細項目'
+2026-11-28 19:10:04 [INFO] sekisan.views.tree_editor: Opened dialog: 項目の削除確認 (level=詳細項目 name='新しい詳細項目' descendants=0)
+2026-11-28 19:10:06 [INFO] sekisan.views.tree_editor: Opened dialog: 項目の削除確認 (level=詳細項目 name='新しい詳細項目' descendants=0)
+2026-11-28 19:10:06 [INFO] sekisan.views.tree_editor: Deleted tree node: uid=38427e41115b4d7d99c05657eb742275 name='新しい詳細項目'
+2026-11-28 19:10:09 [INFO] sekisan.views.tree_editor: Opened dialog: 項目の削除確認 (level=詳細項目 name='新しい詳細項目' descendants=0)
+2026-11-28 19:10:10 [INFO] sekisan.views.tree_editor: Opened dialog: 項目の削除確認 (level=詳細項目 name='新しい詳細項目' descendants=0)
+2026-11-28 19:10:10 [INFO] sekisan.views.tree_editor: Deleted tree node: uid=029afaeaf8f04f12b3952a74c08a0048 name='新しい詳細項目'
+2026-11-28 19:10:12 [INFO] sekisan.views.tree_editor: Opened dialog: 項目の削除確認 (level=詳細項目 name='新しい詳細項目' descendants=0)
+2026-11-28 19:10:15 [INFO] sekisan.views.tree_editor: Opened dialog: 項目の削除確認 (level=詳細項目 name='新しい詳細項目' descendants=0)
+2026-11-28 19:10:15 [INFO] sekisan.views.tree_editor: Deleted tree node: uid=fc112a0227674710aece0c59a3c96abf name='新しい詳細項目'
+2026-11-28 19:11:41 [INFO] sekisan.views.state: Saving current estimate: estimate_id=2 project_id=1 title='テスト件名' force=False
+2026-11-28 19:11:41 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=2 project_id=1 title='テスト件名' total_man_days=4.00 force=False
+2026-11-28 19:11:41 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:11:41 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 19:11:41.908591
+2026-11-28 19:11:41 [INFO] sekisan.views.state: Save complete: estimate_id=2 updated_at=2026-11-28 19:11:41.908591
+2026-11-28 19:13:09 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=False)
+2026-11-28 19:13:09 [INFO] sekisan.views.state: Switching project: target project_id=2
+2026-11-28 19:13:09 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=2 title='tes2'
+2026-11-28 19:13:11 [INFO] sekisan.views.header_bar: Opened dialog: 案件の削除確認 (project_id=2 name='tes2')
+2026-11-28 19:13:13 [INFO] sekisan.views.header_bar: Opened dialog: 案件の削除確認 (project_id=2 name='tes2')
+2026-11-28 19:13:13 [INFO] sekisan.controllers.estimate_controller: Starting delete_project_and_estimates: project_id=2
+2026-11-28 19:13:13 [INFO] sekisan.controllers.estimate_controller: Committed delete_project_and_estimates: project_id=2
+2026-11-28 19:13:13 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:13:13 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 19:13:13 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=2 project_id=1 updated_at=2026-11-28 19:11:41.908591
+2026-11-28 19:14:14 [INFO] sekisan.models.database: Initializing database at D:\python\sekisan_streamlit\sekisan.db
+2026-11-28 19:14:21 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:14:21 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:14:21 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 19:14:21 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=2 project_id=1 updated_at=2026-11-28 19:11:41.908591
+2026-11-28 19:24:44 [INFO] sekisan.views.state: Saving current estimate: estimate_id=2 project_id=1 title='テスト件名' force=False
+2026-11-28 19:24:44 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=2 project_id=1 title='テスト件名' total_man_days=14.00 force=False
+2026-11-28 19:24:44 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:24:44 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 19:24:44.869782
+2026-11-28 19:24:44 [INFO] sekisan.views.state: Save complete: estimate_id=2 updated_at=2026-11-28 19:24:44.869782
+2026-11-28 19:27:17 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_app_boot_add_hierarchy_an0\ui_test.db
+2026-11-28 19:27:17 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_app_boot_add_hierarchy_an0\ui_test.db
+2026-11-28 19:27:17 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:27:17 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:27:17 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=1 title='次期基幹システム開発'
+2026-11-28 19:27:18 [INFO] sekisan.views.state: Saving current estimate: estimate_id=None project_id=1 title='次期基幹システム開発' force=False
+2026-11-28 19:27:18 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='次期基幹システム開発' total_man_days=5.50 force=False
+2026-11-28 19:27:18 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:27:18 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:27:18.058953
+2026-11-28 19:27:18 [INFO] sekisan.views.state: Save complete: estimate_id=1 updated_at=2026-11-28 19:27:18.058953
+2026-11-28 19:27:18 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:27:18 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_dirty_project_switch_canc0\switch_test.db
+2026-11-28 19:27:18 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_dirty_project_switch_canc0\switch_test.db
+2026-11-28 19:27:18 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:27:18 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:27:18 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=1 title='案件A'
+2026-11-28 19:27:18 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=True)
+2026-11-28 19:27:18 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 19:27:18 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 19:27:18 [INFO] sekisan.views.header_bar: Unsaved dialog choice: キャンセル
+2026-11-28 19:27:18 [INFO] sekisan.views.header_bar: Project selectbox changed: 1 -> 2 (is_dirty=True)
+2026-11-28 19:27:18 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 19:27:18 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_project', 'project_id': 2})
+2026-11-28 19:27:18 [INFO] sekisan.views.header_bar: Unsaved dialog choice: 保存して切替
+2026-11-28 19:27:18 [INFO] sekisan.views.state: Saving current estimate: estimate_id=None project_id=1 title='案件A' force=False
+2026-11-28 19:27:18 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='案件A' total_man_days=8.00 force=False
+2026-11-28 19:27:18 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:27:18 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:27:18.873465
+2026-11-28 19:27:18 [INFO] sekisan.views.state: Save complete: estimate_id=1 updated_at=2026-11-28 19:27:18.873465
+2026-11-28 19:27:18 [INFO] sekisan.views.state: Switching project: target project_id=2
+2026-11-28 19:27:18 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=2 title='案件B'
+2026-11-28 19:27:19 [INFO] sekisan.views.state: Saving current estimate: estimate_id=None project_id=2 title='案件B' force=False
+2026-11-28 19:27:19 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=2 title='案件B' total_man_days=3.25 force=False
+2026-11-28 19:27:19 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:27:19 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 19:27:19.304767
+2026-11-28 19:27:19 [INFO] sekisan.views.state: Save complete: estimate_id=2 updated_at=2026-11-28 19:27:19.304767
+2026-11-28 19:27:19 [INFO] sekisan.views.header_bar: Project selectbox changed: 2 -> 1 (is_dirty=False)
+2026-11-28 19:27:19 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:27:19 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:27:19 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=1 project_id=1 updated_at=2026-11-28 19:27:18.873465
+2026-11-28 19:27:19 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_master_dialog_does_not_re0\dialog_test.db
+2026-11-28 19:27:19 [INFO] sekisan.views.master_dialog: Opened dialog: マスタ・アプリ設定
+2026-11-28 19:27:19 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_delete_confirmation_dialo0\del_dialog_test.db
+2026-11-28 19:27:19 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_delete_confirmation_dialo0\del_dialog_test.db
+2026-11-28 19:27:19 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:27:19 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:27:19 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=1 title='削除確認案件'
+2026-11-28 19:27:20 [INFO] sekisan.views.tree_editor: Opened dialog: 項目の削除確認 (level=大分類 name='(名称未入力)' descendants=1)
+2026-11-28 19:27:20 [INFO] sekisan.views.header_bar: Opened dialog: 案件の削除確認 (project_id=1 name='削除確認案件')
+2026-11-28 19:27:20 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_db_initialization_wal_and0\test_sekisan.db
+2026-11-28 19:27:20 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_master_crud_and_foreign_k0\crud.db
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='セキュリティ見積' total_man_days=3.00 force=False
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:27:20.352315
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:27:20 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_tree_rollup_clone_and_mut0\tree.db
+2026-11-28 19:27:20 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_optimistic_locking_and_fo0\lock.db
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=None title='初期見積' total_man_days=20.00 force=False
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:27:20.434287
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='UserB更新版' total_man_days=20.00 force=False
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:27:20.441554
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='UserA競合版' total_man_days=20.00 force=False
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:27:20 [WARNING] sekisan.controllers.estimate_controller: OptimisticLockError: estimate_id=1 expected=2026-11-28 19:27:20.434287 current=2026-11-28 19:27:20.441554
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='UserA強制上書き版' total_man_days=20.00 force=True
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:27:20.449812
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 project_id=None title='削除済みへの保存' total_man_days=20.00 force=True
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:27:20 [WARNING] sekisan.controllers.estimate_controller: OptimisticLockError: estimate_id=1 was deleted
+2026-11-28 19:27:20 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_excel_export_structure_an0\excel.db
+2026-11-28 19:27:20 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_csv_export_utf8_sig_forma0\csv.db
+2026-11-28 19:27:20 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-9\test_delete_project_and_estima0\delete_proj.db
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=1 title='削除対象案件' total_man_days=20.00 force=False
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:27:20.619088
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None project_id=2 title='残す案件' total_man_days=20.00 force=False
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 19:27:20.619088
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Starting delete_project_and_estimates: project_id=1
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Committed delete_project_and_estimates: project_id=1
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:27:20 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 19:30:54 [INFO] sekisan.models.database: Initializing database at D:\python\sekisan_streamlit\sekisan.db
+2026-11-28 19:31:53 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:31:53 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:31:53 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 19:31:53 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=2 project_id=1 updated_at=2026-11-28 19:24:44.869782
+2026-11-28 19:33:12 [INFO] sekisan.models.database: Initializing database at D:\python\sekisan_streamlit\sekisan.db
+2026-11-28 19:33:17 [INFO] sekisan.views.header_bar: Project selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:33:17 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:33:17 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 19:33:17 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=2 project_id=1 updated_at=2026-11-28 19:24:44.869782
+2026-11-28 19:33:47 [INFO] sekisan.views.state: Saving current estimate: estimate_id=2 project_id=1 title='テスト件名' force=False
+2026-11-28 19:33:47 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=2 project_id=1 title='テスト件名' total_man_days=25.00 force=False
+2026-11-28 19:33:47 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:33:47 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 19:33:47.266862
+2026-11-28 19:33:47 [INFO] sekisan.views.state: Save complete: estimate_id=2 updated_at=2026-11-28 19:33:47.266862
+2026-11-28 19:37:36 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 19:37:49 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 19:37:53 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 19:37:58 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 19:37:58 [INFO] sekisan.views.master_dialog: Created new project via dialog: id=4 name='test4'
+2026-11-28 19:37:58 [INFO] sekisan.views.state: Switching project: target project_id=4
+2026-11-28 19:37:58 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=4 title='test4'
+2026-11-28 19:38:01 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 19:38:03 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 19:38:19 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 19:38:19 [INFO] sekisan.views.master_dialog: Created new project via dialog: id=5 name='test5'
+2026-11-28 19:38:19 [INFO] sekisan.views.state: Switching project: target project_id=5
+2026-11-28 19:38:19 [INFO] sekisan.views.state: Resetting editor to blank estimate: project_id=5 title='test5'
+2026-11-28 19:38:51 [INFO] sekisan.views.header_bar: Project selectbox changed: 5 -> 1 (is_dirty=False)
+2026-11-28 19:38:51 [INFO] sekisan.views.state: Switching project: target project_id=1
+2026-11-28 19:38:51 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 19:38:51 [INFO] sekisan.views.state: Loaded estimate into state: estimate_id=2 project_id=1 updated_at=2026-11-28 19:33:47.266862
+2026-11-28 19:39:02 [INFO] sekisan.views.state: Saving current estimate: estimate_id=2 project_id=1 title='テスト件名' force=False
+2026-11-28 19:39:02 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=2 project_id=1 title='テスト件名' total_man_days=25.00 force=False
+2026-11-28 19:39:02 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:39:02 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 19:39:02.477249
+2026-11-28 19:39:02 [INFO] sekisan.views.state: Save complete: estimate_id=2 updated_at=2026-11-28 19:39:02.477249
+2026-11-28 19:39:20 [INFO] sekisan.views.master_dialog: Opened dialog: 新規件名の追加
+2026-11-28 19:47:41 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_app_boot_edit_5_fields_ad0\ui_test.db
+2026-11-28 19:47:41 [INFO] sekisan.controllers.estimate_controller: Creating new estimate: name='次期基幹システム開発' client='株式会社テスト'
+2026-11-28 19:47:41 [INFO] sekisan.controllers.estimate_controller: Created estimate id=1 name='次期基幹システム開発'
+2026-11-28 19:47:41 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_app_boot_edit_5_fields_ad0\ui_test.db
+2026-11-28 19:47:41 [INFO] sekisan.views.header_bar: Estimate selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:47:41 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:47:41 [INFO] sekisan.views.state: Loaded estimate into state: id=1 name='次期基幹システム開発' updated_at=2026-11-28 19:47:41.088118
+2026-11-28 19:47:41 [INFO] sekisan.views.state: Saving current estimate: id=1 name='次期基幹システム開発' force=False
+2026-11-28 19:47:41 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 name='次期基幹システム開発' total_man_days=5.50 force=False
+2026-11-28 19:47:41 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:47:41 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:47:41.977319
+2026-11-28 19:47:41 [INFO] sekisan.views.state: Save complete: id=1 updated_at=2026-11-28 19:47:41.977319
+2026-11-28 19:47:42 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:47:42 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_dirty_estimate_switch_can0\switch_test.db
+2026-11-28 19:47:42 [INFO] sekisan.controllers.estimate_controller: Creating new estimate: name='案件A' client='クライアントA'
+2026-11-28 19:47:42 [INFO] sekisan.controllers.estimate_controller: Created estimate id=1 name='案件A'
+2026-11-28 19:47:42 [INFO] sekisan.controllers.estimate_controller: Creating new estimate: name='案件B' client='クライアントB'
+2026-11-28 19:47:42 [INFO] sekisan.controllers.estimate_controller: Created estimate id=2 name='案件B'
+2026-11-28 19:47:42 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_dirty_estimate_switch_can0\switch_test.db
+2026-11-28 19:47:42 [INFO] sekisan.views.header_bar: Estimate selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:47:42 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:47:42 [INFO] sekisan.views.state: Loaded estimate into state: id=1 name='案件A' updated_at=2026-11-28 19:47:42.050937
+2026-11-28 19:47:42 [INFO] sekisan.views.header_bar: Estimate selectbox changed: 1 -> 2 (is_dirty=True)
+2026-11-28 19:47:42 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_estimate', 'estimate_id': 2})
+2026-11-28 19:47:42 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_estimate', 'estimate_id': 2})
+2026-11-28 19:47:42 [INFO] sekisan.views.header_bar: Unsaved dialog choice: キャンセル
+2026-11-28 19:47:42 [INFO] sekisan.views.header_bar: Estimate selectbox changed: 1 -> 2 (is_dirty=True)
+2026-11-28 19:47:42 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_estimate', 'estimate_id': 2})
+2026-11-28 19:47:42 [INFO] sekisan.views.header_bar: Opened dialog: 未保存の変更があります (action={'type': 'switch_estimate', 'estimate_id': 2})
+2026-11-28 19:47:42 [INFO] sekisan.views.header_bar: Unsaved dialog choice: 保存して切替
+2026-11-28 19:47:42 [INFO] sekisan.views.state: Saving current estimate: id=1 name='案件A' force=False
+2026-11-28 19:47:42 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 name='案件A' total_man_days=8.00 force=False
+2026-11-28 19:47:42 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:47:42 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:47:42.797347
+2026-11-28 19:47:42 [INFO] sekisan.views.state: Save complete: id=1 updated_at=2026-11-28 19:47:42.797347
+2026-11-28 19:47:42 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 19:47:42 [INFO] sekisan.views.state: Loaded estimate into state: id=2 name='案件B' updated_at=2026-11-28 19:47:42.057124
+2026-11-28 19:47:42 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:47:43 [INFO] sekisan.views.state: Saving current estimate: id=2 name='案件B' force=False
+2026-11-28 19:47:43 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=2 name='案件B' total_man_days=3.25 force=False
+2026-11-28 19:47:43 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:47:43 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 19:47:43.214705
+2026-11-28 19:47:43 [INFO] sekisan.views.state: Save complete: id=2 updated_at=2026-11-28 19:47:43.214705
+2026-11-28 19:47:43 [INFO] sekisan.views.header_bar: Estimate selectbox changed: 2 -> 1 (is_dirty=False)
+2026-11-28 19:47:43 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:47:43 [INFO] sekisan.views.state: Loaded estimate into state: id=1 name='案件A' updated_at=2026-11-28 19:47:42.797347
+2026-11-28 19:47:43 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_master_dialog_has_two_tab0\dialog_test.db
+2026-11-28 19:47:43 [INFO] sekisan.views.master_dialog: Opened dialog: マスタ・アプリ設定
+2026-11-28 19:47:43 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_delete_confirmation_dialo0\del_dialog_test.db
+2026-11-28 19:47:43 [INFO] sekisan.controllers.estimate_controller: Creating new estimate: name='削除確認案件' client=''
+2026-11-28 19:47:43 [INFO] sekisan.controllers.estimate_controller: Created estimate id=1 name='削除確認案件'
+2026-11-28 19:47:43 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_delete_confirmation_dialo0\del_dialog_test.db
+2026-11-28 19:47:43 [INFO] sekisan.views.header_bar: Estimate selectbox changed: None -> 1 (is_dirty=False)
+2026-11-28 19:47:43 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:47:43 [INFO] sekisan.views.state: Loaded estimate into state: id=1 name='削除確認案件' updated_at=2026-11-28 19:47:43.639335
+2026-11-28 19:47:43 [INFO] sekisan.views.tree_editor: Opened dialog: 項目の削除確認 (level=大分類 name='(名称未入力)' descendants=1)
+2026-11-28 19:47:44 [INFO] sekisan.views.header_bar: Opened dialog: 案件の削除確認 (id=1 name='削除確認案件')
+2026-11-28 19:47:44 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_db_initialization_wal_uni0\test_sekisan.db
+2026-11-28 19:47:44 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_legacy_schema_auto_migrat0\legacy.db
+2026-11-28 19:47:44 [INFO] sekisan.models.database: Detected legacy schema (project_master=True, estimates_cols=['author', 'created_at', 'id', 'notes', 'project_id', 'title', 'total_man_days', 'updated_at', 'version']). Running migration...
+2026-11-28 19:47:44 [INFO] sekisan.models.database: Legacy schema migration completed successfully.
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=10
+2026-11-28 19:47:44 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_master_crud_duplicate_nam0\crud.db
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Creating new estimate: name='基幹システム刷新' client='株式会社テスト'
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Created estimate id=1 name='基幹システム刷新'
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Creating new estimate: name='基幹システム刷新' client=''
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 name='基幹システム刷新v2' total_man_days=3.00 force=False
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:47:44.235445
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Deleting estimate_id=1 (cascading 4 tiers)
+2026-11-28 19:47:44 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_tree_rollup_clone_and_mut0\tree.db
+2026-11-28 19:47:44 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_optimistic_locking_and_fo0\lock.db
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=None name='初期見積' total_man_days=20.00 force=False
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:47:44.293645
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 name='UserB更新版' total_man_days=20.00 force=False
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:47:44.302270
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 name='UserA競合版' total_man_days=20.00 force=False
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:47:44 [WARNING] sekisan.controllers.estimate_controller: OptimisticLockError: estimate_id=1 expected=2026-11-28 19:47:44.293645 current=2026-11-28 19:47:44.302270
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 name='UserA強制上書き版' total_man_days=20.00 force=True
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=1 updated_at=2026-11-28 19:47:44.318893
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=1
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Deleting estimate_id=1 (cascading 4 tiers)
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=1 name='削除済みへの保存' total_man_days=20.00 force=True
+2026-11-28 19:47:44 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:47:44 [WARNING] sekisan.controllers.estimate_controller: OptimisticLockError: estimate_id=1 was deleted
+2026-11-28 19:47:44 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_excel_export_structure_an0\excel.db
+2026-11-28 19:47:44 [INFO] sekisan.models.database: Initializing database at C:\Users\kabot\AppData\Local\Temp\pytest-of-kabot\pytest-10\test_csv_export_utf8_sig_forma0\csv.db
+2026-11-28 19:50:31 [INFO] sekisan.models.database: Initializing database at D:\python\sekisan_streamlit\sekisan.db
+2026-11-28 19:50:31 [INFO] sekisan.models.database: Detected legacy schema (project_master=True, estimates_cols=['author', 'created_at', 'id', 'notes', 'project_id', 'title', 'total_man_days', 'updated_at', 'version']). Running migration...
+2026-11-28 19:50:31 [INFO] sekisan.models.database: Legacy schema migration completed successfully.
+2026-11-28 19:50:41 [INFO] sekisan.views.header_bar: Estimate selectbox changed: None -> 2 (is_dirty=False)
+2026-11-28 19:50:41 [INFO] sekisan.controllers.estimate_controller: Loading estimate_id=2
+2026-11-28 19:50:41 [INFO] sekisan.views.state: Loaded estimate into state: id=2 name='テスト件名' updated_at=2026-11-28 19:39:02.477249
+2026-11-28 19:51:01 [INFO] sekisan.views.state: Saving current estimate: id=2 name='テスト件名' force=False
+2026-11-28 19:51:01 [INFO] sekisan.controllers.estimate_controller: Starting save_estimate: estimate_id=2 name='テスト件名' total_man_days=25.00 force=False
+2026-11-28 19:51:01 [INFO] sekisan.controllers.estimate_controller: DB transaction BEGIN IMMEDIATE acquired
+2026-11-28 19:51:01 [INFO] sekisan.controllers.estimate_controller: Committed save_estimate: estimate_id=2 updated_at=2026-11-28 19:51:01.256703
+2026-11-28 19:51:01 [INFO] sekisan.views.state: Save complete: id=2 updated_at=2026-11-28 19:51:01.256703
